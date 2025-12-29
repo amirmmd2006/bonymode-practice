@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>منوی دسته‌بندی کالا - دقیقاً مثل دیجی‌کالا</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family: "IRANSans", Tahoma, Arial, sans-serif; background:#f0f2f4; padding:20px 0; }
+
+    /* نوار اصلی منو */
+    .digi-menu {
+        background:#fff;
+        border-radius:16px;
+        box-shadow:0 8px 30px rgba(0,0,0,0.1);
+        overflow:hidden;
+        width:280px;
+        margin:0 auto;
+    }
+
+    .menu-btn {
+        background:#e91e63;
+        color:#fff;
+        padding:18px 24px;
+        font-size:17px;
+        font-weight:bold;
+        text-align:center;
+        cursor:pointer;
+        border:none;
+        width:100%;
+    }
+    .menu-btn i { margin-left:10px; }
+
+    /* منوی اصلی (دراپ‌داون اول) */
+    .dropdown {
+        position:relative;
+    }
+
+    .dropdown-content {
+        background:#fff;
+        max-height:0;
+        overflow:hidden;
+        transition:max-height 0.5s ease;
+    }
+
+    .dropdown:hover .dropdown-content {
+        max-height:2000px; /* کافیه برای همه آیتم‌ها */
+    }
+
+    .dropdown-content a {
+        display:block;
+        padding:16px 24px;
+        color:#333;
+        text-decoration:none;
+        font-size:14.5px;
+        transition:0.3s;
+        position:relative;
+        border-bottom:1px solid #f0f0f0;
+    }
+
+    .dropdown-content a:hover {
+        background:#f8f9fa;
+        color:#e91e63;
+        padding-right:32px;
+    }
+
+    .dropdown-content a i {
+        margin-left:14px;
+        color:#888;
+        width:24px;
+        text-align:center;
+    }
+
+    /* مگامنو (دراپ‌داون دوم) - دقیقاً کنار منوی اول */
+    .mega-menu {
+        position:absolute;
+        top:0;
+        right:100%;
+        width:820px;
+        height:100%;
+        background:#fff;
+        border-radius:16px 0 0 16px;
+        box-shadow:-10px 0 40px rgba(0,0,0,0.15);
+        opacity:0;
+        padding:35px 40px;
+        display:flex;
+        flex-wrap:wrap;
+        gap:30px;
+        align-content:flex-start;
+        overflow-y:auto;
+    }
+
+    /* وقتی روی آیتم دارای مگامنو هاور می‌شه */
+    .has-mega {
+        position:relative;
+    }
+
+    .has-mega:hover > .mega-menu {
+        opacity:1;
+        transform:translateX(0);
+    }
+
+    /* ستون‌های مگامنو */
+    .mega-col {
+        flex:1;
+        min-width:210px;
+    }
+
+    .mega-col h3 {
+        color:#19bfd3;
+        font-size:15px;
+        font-weight:bold;
+        margin-bottom:18px;
+        padding-bottom:8px;
+        border-bottom:2px solid #19bfd3;
+    }
+
+    .mega-col a {
+        display:block;
+        padding:10px 0;
+        color:#555;
+        font-size:14px;
+        text-decoration:none;
+    }
+
+    .mega-col a:hover {
+        color:#e91e63;
+        padding-right:8px;
+    }
+</style>
+</head>
+<body>
+
+<div class="digi-menu">
+    <button class="menu-btn"><i class="fa fa-bars"></i> دسته‌بندی کالا</button>
+
+    <div class="dropdown">
+        <div class="dropdown-content">
+
+            <!-- 1. کالای دیجیتال (مثال کامل با مگامنو) -->
+            <a href="#" class="has-mega">
+                <i class="fas fa-laptop"></i>کالای دیجیتال
+                <div class="mega-menu">
+                    <div class="mega-col">
+                        <h3>موبایل</h3>
+                        <a href="#">سامسونگ</a>
+                        <a href="#">اپل</a>
+                        <a href="#">شیائومی</a>
+                        <a href="#">هواوی</a>
+                        <a href="#">نوکیا</a>
+                    </div>
+                    <div class="mega-col">
+                        <h3>لپ‌تاپ</h3>
+                        <a href="#">لنوو</a>
+                        <a href="#">ایسوس</a>
+                        <a href="#">دل</a>
+                        <a href="#">اچ‌پی</a>
+                    </div>
+                    <div class="mega-col">
+                        <h3>لوازم جانبی</h3>
+                        <a href="#">هدفون و هندزفری</a>
+                        <a href="#">پاوربانک</a>
+                        <a href="#">کیس و قاب</a>
+                        <a href="#">شارژر</a>
+                    </div>
+                    <div class="mega-col">
+                        <h3>ساعت هوشمند</h3>
+                        <a href="#">اپل واچ</a>
+                        <a href="#">سامسونگ گلکسی واچ</a>
+                        <a href="#">شیائومی</a>
+                    </div>
+                </div>
+            </a>
+
+            <!-- 2. مد و پوشاک -->
+            <a href="#" class="has-mega">
+                <i class="fas fa-tshirt"></i>مد و پوشاک
+                <div class="mega-menu">
+                    <div class="mega-col"><h3>لباس مردانه</h3><a href="#">تی‌شرت</a><a href="#">شلوار جین</a><a href="#">کت و شلوار</a></div>
+                    <div class="mega-col"><h3>لباس زنانه</h3><a href="#">مانتو</a><a href="#">شلوار زنانه</a><a href="#">بلوز</a></div>
+                    <div class="mega-col"><h3>کفش</h3><a href="#">کفش ورزشی</a><a href="#">صندل</a><a href="#">بوت</a></div>
+                </div>
+            </a>
+
+            <!-- 3. خانه و آشپزخانه -->
+            <a href="#" class="has-mega">
+                <i class="fas fa-home"></i>خانه و آشپزخانه
+                <div class="mega-menu">
+                    <div class="mega-col"><h3>لوازم برقی</h3><a href="#">یخچال</a><a href="#">ماشین لباسشویی</a></div>
+                    <div class="mega-col"><h3>دکوراسیون</h3><a href="#">مبلمان</a><a href="#">پرده</a></div>
+                </div>
+            </a>
+
+            <!-- بقیه آیتم‌ها (بدون مگامنو) -->
+            <a href="#"><i class="fas fa-bicycle"></i>ورزش و سفر</a>
+            <a href="#"><i class="fas fa-heart"></i>زیبایی و سلامت</a>
+            <a href="#"><i class="fas fa-child"></i>مادر و کودک</a>
+            <a href="#"><i class="fas fa-car"></i>خودرو و موتورسیکلت</a>
+            <a href="#"><i class="fas fa-book"></i>کتاب و مجله</a>
+            <a href="#"><i class="fas fa-gift"></i>هدیه و صنایع دستی</a>
+            <a href="#"><i class="fas fa-utensils"></i>سوپرمارکت</a>
+
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
