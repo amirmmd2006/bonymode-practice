@@ -4,22 +4,94 @@
     <meta charset="UTF-8">
     <link rel="stylesheet" href="projectbanimode.css">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>خرید پوشاک از مرکز خرید بانی مد</title>
-    <link rel="icon" href="image/icon-title.jpeg" type="image/x-icon">
+        <link rel="icon" href="image/icon-title.jpeg" type="image/x-icon">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100..900&display=swap">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+
+    <title>خرید پوشاک از مرکز خرید بانی مد</title>
 
 </head>
 <body>
+  <input type="checkbox" id="m-cat" style="display:none">
+
   <div class="mobile-navbar">
     <a href=""><i class='fas fa-home'></i><br>خانه</a>
-    <a href=""><i class='fa fa-bars'></i><br>دسته بندی</a>
+      <label for="m-cat" class="mob-btn"><i class='fa fa-bars'></i><br>دسته بندی</label>
     <a href=""><i class="fas fa-shopping-cart"></i><br>سبد خرید</a>
     <a href=""><i class="fas fa-user"></i><br>پروفایل</a>
   </div>
+  <label for="m-cat" class="mob-overlay"></label>
+
+<div class="cat-page">
+  <input type="radio" name="cc" id="cc-new" checked>
+  <input type="radio" name="cc" id="cc-poshak">
+  <input type="radio" name="cc" id="cc-sport">
+  <input type="radio" name="cc" id="cc-beauty">
+  <input type="radio" name="cc" id="cc-home">
+
+  <div class="cat-search">
+    <label for="m-cat" style="cursor:pointer">→</label>
+    <input placeholder="جست‌وجو میان هزاران برند و صدها هزار کالا">
+  </div>
+
+  <div class="cat-body">
+    <div class="cat-side">
+      <label for="cc-new"><i class="fas fa-star"></i>جدیدترین‌ها</label>
+      <label for="cc-poshak"><i class="fas fa-tshirt"></i>مد و پوشاک</label>
+      <label for="cc-sport"><i class="fas fa-biking"></i>ورزش و سفر</label>
+      <label for="cc-beauty"><i class="fas fa-heart"></i>زیبایی و سلامت</label>
+      <label for="cc-home"><i class="fa fa-home"></i>لوازم خانه</label>
+      <label for="cc-baby"><i class="fas fa-baby-carriage"></i>کودک و سرگرمی</label>
+    </div>
+
+    <div class="cat-main">
+      <div class="cat-top"><span>جدیدترین‌ها</span><a class="green" href="#">همه کالاهای جدیدترین‌ها ‹</a></div>
+      <br>
+      <div id="g-new" class="cat-grid">
+        <a href="#"><img src="image/dropimg.jpg">جدیدترین‌های مد و پوشاک</a>
+        <a href="#"><img src="image/dropimg3.jpg">جدیدترین‌های ورزش و سفر</a>
+        <a href="#"><img src="image/dropimg2.jpg">جدیدترین‌های سلامت و زیبایی</a>
+        <a href="#"><img src="image/dropimg.jpg">جدیدترین‌های لوازم خانه</a>
+        <a href="#"><img src="image/dropimg2.jpg">جدیدترین‌های کودک</a>
+        <a href="#"><img src="image/dropimg3.jpg">جدیدترین‌های دیجیتال</a>
+      </div>
+      <div id="g-poshak" class="cat-grid">
+        <a href="#"><img src="image/dropimg.jpg">لباس مردانه</a>
+        <a href="#"><img src="image/dropimg2.jpg">لباس زنانه</a>
+        <a href="#"><img src="image/dropimg3.jpg">کفش مردانه</a>
+      </div>
+      <div id="g-sport" class="cat-grid">
+        <a href="#"><img src="image/dropimg.jpg">لباس ورزشی</a>
+        <a href="#"><img src="image/dropimg2.jpg">کفش ورزشی</a>
+      </div>
+      <div id="g-beauty" class="cat-grid">
+        <a href="#"><img src="image/dropimg.jpg">عطر و ادکلن</a>
+        <a href="#"><img src="image/dropimg3.jpg">لوازم آرایشی</a>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- پنل موبایل -->
+<div class="mobile-mega">
+  <div class="mob-head">
+    <b>دسته بندی کالا</b>
+    <label for="m-cat" class="mob-close">✕</label>
+  </div>
+
+  <div class="mob-body">
+    <a href="#"><i class="fas fa-star"></i> جدیدترین ها</a>
+    <a href="#"><i class="fas fa-tshirt"></i> مد و پوشاک</a>
+    <a href="#"><i class="fas fa-biking"></i> ورزش و سفر</a>
+    <a href="#"><i class="fas fa-heart"></i> زیبایی و سلامت</a>
+    <a href="#"><i class="fa fa-home"></i> لوازم خانه</a>
+    <a href="#"><i class="fas fa-baby-carriage"></i> کودک و سرگرمی</a>
+    <a href="#"><i class="fas fa-tv"></i> کالای دیجیتال</a>
+  </div>
+</div>
 <div class="navbar">
     <div class="right">
       <button class="buy-button" onclick="window.location.href='shop.html'"><i class="fas fa-shopping-cart"></i></button>        
@@ -35,64 +107,106 @@
   </div>
 <div class="topnav">
         <div class="dropdown">
-            <button class="dropbtn"><i class="fa fa-bars"></i>دسته بندی کالا</button>   
+          <div class="mega-wrap">
+            <div class="dropbtn"><i class="fa fa-bars"></i>دسته بندی کالا</div>   
 
-            <div class="dropdown-content">
-                <a href=""><i class="fas fa-tshirt"></i>   مد و پوشاک</a>
-                <div class="more-dropdown">
-                  <div class="other">
-                    <div class="head"><a href="#">لباس مردانه</a></div>
-                    <a href="">کاپشن مردانه</a>
-                    <a href="">ژاکت و پلیور مردانه</a>
-                    <a href="">سویشرت مردانه</a>
-                    <a href="">هودی مردانه</a>
-                    <a href="">پافر مردانه</a>
-                    <a href="">پالتو مردانه</a>
-                    <a href="">بارانی مردانه</a>
-                    <a href="">شلوار مردانه</a>
-                    <a href="">پیراهن مردانه</a>
-                    <a href="">کت تک مردانه</a>
-                    <a href="">کت چرم مردانه</a>
-                    <a href="">کت و شلوار مردانه</a>
-                    <a href="">تیشرت مردانه</a>
-                  </div>
-                </div>
-                <a href=""><i class="fas fa-bicycle"></i>   ورزش و سفر</a>
-                <div class="more-dropdown">
-                    <div class="other">
-                  <div class="head"><a href="#">لباس ورزشی</a></div>
-                  <a href="">لباس ورزشی مردانه</a>
-                  <a href="">لباس ورزشی زنانه</a>
-                  <a href="">لباس ورزشی پسرانه</a>
-                  <div class="head"><a href="">کفش ورزشی</a></div>
-                  <a href="">کفش ورزشی مردانه</a>
-                  <a href="">کفش ورزشی زنانه</a>
-                  <a href="">کفش ورزشی پسرانه</a>
-                  </div>
-                </div>
-                <a href=""><i class="fas fa-heart"></i>   زیبایی و سلامت</a>
-                <a href=""><i class="fas fa-home"></i>   لوزام خانه</a>
-                <a href=""><i class="fab fa-black-tie"></i>   خانه مد</a>
-                <a href=""><i class="fas fa-stopwatch"></i>   ساعت و زیورالات</a>
-                <a href=""><i class="fas fa-child"></i>   کودک و سرگرمی</a>
-                <a href=""><i class="fas fa-laptop"></i>   کالای دیجیتال</a>
-                <a href="#"><i class="fas fa-paint-brush"></i>   هنر و سرگرمی</a>
-                <a href=""><i class="fas fa-star"></i>    جدیدترین ها</a>
-            </div>
-           
-    <a href="#">شگفت انگیز</a>
-    <a href="#">مد روز</a>
-    <a href="#">اوتلت</a>
-    <button class="dropbtn">برندها</button>
-        <div class="dropdown-content">
-          <div class="head"><a href="">برندها</a></div>
+      <div class="mega">
+      <input type="radio" name="cat" id="r-new">
+      <input type="radio" name="cat" id="r-poshak" checked>
+      <input type="radio" name="cat" id="r-sport">
+      <input type="radio" name="cat" id="r-health">
 
+        <!-- راست -->
+        <div class="mega-right">
+          <ul>
+            <label for="r-new"><i class='fas fa-star'></i>جدیدترین ها </label>
+            <label for="r-poshak"><i class='fas fa-tshirt'></i>مد و پوشاک </label>
+            <label for="r-sport"><i class='fas fa-biking'></i>ورزش و سفر </label>
+            <label for="r-health"><i class='fas fa-heart'></i>زیبایی و سلامت</label>
+            <label for="r-home"><i class="fa fa-home"></i>لوازم خانه </label>
+            <label for="r-style"><i class='fas fa-border-style'></i>خانه مد </label>
+            <label for="r-baby"><i class='fas fa-baby-carriage'></i>کودک و سرگرمی.</label>
+            <label for="r-watch"><i class='fas fa-stopwatch'></i>ساعت و زیورآت</label>
+            <label for="r-art"><i class='fab fa-artstation'></i>فرهنگ و هنری</label>
+            <label for="r-digital"><i class='fas fa-tv'></i>کالای دیجیتال</label>
+            <label for="r-animal"><i class='fas fa-shopping-basket'></i>پت شاپ </label>
+          </ul>
         </div>
-    <a href="#">خانه مد</a>
-    <a href="#">کارت هدیه</a>
-    <a href="#">بانی مگ</a>
+        <!-- وسط -->
+        <div class="mega-middle">
+              <div id="m-new" class="middle-panel">
+          <a class="all" href="#">همه محصولات جدیدترین‌ها ></a>
+          <ul>
+            <li><a href="#">جدیدترین مد و پوشاک</a></li>
+            <li><a href="#">جدیدترین ورزشی</a></li>
+            <li><a href="#">جدید‌ترین‌های سلامت و زیبایی</a></li>
+          </ul>
+        </div>
+                <div id="m-poshak" class="middle-panel">
+          <a class="all" href="#">همه محصولات مد و پوشاک ></a>
+          <ul>
+            <li><a href="#">لباس مردانه</a></li>
+            <li><a href="#">لباس زنانه</a></li>
+            <li><a href="#">محصولات بچگانه</a></li>
+            <li><a href="#">کفش مردانه</a></li>
+            <li><a href="#">کفش زنانه</a></li>
+            <li><a href="#">محصولات نوجوان</a></li>
+            <li><a href="#">کیف مردانه</a></li>
+            <li><a href="#">کیف زنانه</a></li>
+            <li><a href="#">محصولات نوزاد</a></li>
+            <li><a href="#">سایز بزرگ</a></li>
+            <li><a href="#">اکسسوری مردانه</a></li>
+            <li><a href="#">اکسسوری زنانه</a></li>
+          </ul>
+        </div>     
+        <div id="m-sport" class="middle-panel">
+          <a class="all" href="">همه محصولات ورزش و سفر</a>
+          <ul>
+            <li><a href="#">لباس ورزشی</a></li>
+            <li><a href="#">کفش ورزشی </a></li>
+            <li><a href="#">کیف ورزشی </a></li>
+            <li><a href="#">لوازم ورزش</a></li>
+          </ul>
+        </div>
+        <div id="m-health" class="middle-panel">
+          <a class="all" href="#">همه محصولات زیبایی و سلامت ‹</a>
+          <ul>
+            <li><a href="#">عطر و ادکلن</a></li>
+            <li><a href="#">لوازم آرایشی</a></li>
+          </ul>
+        </div>
       </div>
+                <!-- چپ -->
+        <div class="mega-left">
+    <a href="#" class="banner big">
+    <img src="image/megaleft1.jpg" alt="چرم مشهد">
+  </a>
+  <a href="#" class="banner big">
+    <img src="image/megaleft2.jpg" alt="pierre cardin">
+  </a>
+          <div class="brands">
+  <div class="label">برندهای<br>برگزیده</div>
+  <div class="box"><img src="image/brand1.jpg" alt="JootiJeans"></div>
+  <div class="box"><img src="image/brand2.jpg" alt="Jeanswest"></div>
+  <div class="box"><img src="image/brand3.jpg" alt="pierre cardin"></div>
+  <div class="box"><img src="image/brand4.jpg" alt="KOTON"></div>
+  <div class="box"><img src="image/brand5.jpg" alt="LC WAIKIKI"></div>
 </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="top-links">
+      <a href="#">شگفت انگیز</a>
+      <a href="#">اوتلت</a>
+      <div class="sep"></div>
+      <a href="#">برند ها</a>
+      <a href="#">خانه مد</a>
+      <a href="#">کارت هدیه</a>
+      <a href="#">بانی مگ</a>
+    </div>
+  </div>
+</div>      
 <div class="main-slide">
 <div class="big-img">
         <img src="image/mainslide1.jpg" alt="اسلاید بزرگ ۱" class="slider-img big-slider">
@@ -409,7 +523,6 @@
     <div><a href=""><img src="image/brand8.jpg" alt=""></a></div>
     <div><a href=""><img src="image/brand9.jpg" alt=""></a></div>
 </div>
-
 
 <div class="favorite-brand">
   <div class="slide-offer-3">
@@ -740,6 +853,50 @@
               <a href=""><img src="image/samandehi.jpg" alt=""></a>
               <a href=""><img src="image/script.jpg" alt=""></a>
             </div>
+  </div>
+  <div class="footer-mobile">
+    <div class="footer-content-mobile">
+      <div class="logo-footer">
+        <div class="footer-logo1"><img src="image/logo-footer1.jpg" alt=""></div>
+        <div class="footer-logo2"><img src="image/logo-footer2.jpg" alt=""></div>
+        <div class="footer-logo3"><img src="image/logo-footer3.jpg" alt=""></div>
+        <div class="footer-logo4"><img src="image/logo-footer4.jpg" alt=""></div>
+        <div class="footer-logo5">ضمانت بازگشت کالا</div>
+        <div class="footer-logo6">ضمانت اصالت</div>
+        <div class="footer-logo7">خدمات پس از فروش</div>
+        <div class="footer-logo8">تحویل سریع و اسان</div>
+      </div>
+      <div class="app">
+        <div><h3>دانلود اپلیکیشن بانی مد</h3></div>
+        <div><p>نجربه خریدی بهتر و ساده تر در انتظار شماست</p></div>
+        <div class="app-download"><a href=""><i class='fas fa-file-download'></i>دانلود اپلیکیشن</a></div>
+      </div>
+      <div class="communication">
+        <div><i class="fa fa-phone"></i>09966412101</div>
+        <div><i class="fas fa-sms"></i>2101</div>
+        <div><i class="fas fa-envelope"></i>amir.m.jalali2101@gmail.com</div>
+      </div>
+      <div class="social-mobile">
+        <i class='fab fa-telegram'></i>
+        <i class='fab fa-instagram'></i>
+        <i class='fab fa-youtube'></i>
+        <i class="fab fa-twitter-square"></i>
+        </div>
+        <div class="describe-site">
+        <h3>مرکز خرید انلاین بانی مد</h3>
+        <p>به مرکز خرید آنلاین بانی‌مد خوش آمدید؛ مقصد کامل خرید اینترنتی در مد و پوشاک و همراه همیشگی لایف استایل شما. اینجا خرید آنلاین لباس، کیف و کفش، اکسسوری و حتی محصولات بهداشتی به تجربه‌ای سریع، لذت‌بخش و مطمئن تبدیل می‌شود. اگر دنبال تنوع واقعی و محتوای راهنمای کاربردی هستید، همین‌جا هر روز می‌توانید استایل و سبک و زندگی خودتان را تازه‌تر کنید. مرکز خرید آنلاین بانی‌مد از پوشاک زنانه و مردانه تا آیتم‌های بچگانه و نوجوان، از کالکشن‌های چهار فصل تا آیتم‌های ترند و پرفروش را یک‌جا گرد آورده تا انتخاب برای شما ساده و نتیجه دقیقاً مطابق سلیقه و نیازتان باشد.</p>
+        <h3>چرا خرید از مرکز خرید آنلاین بانی‌مد؟</h3>
+        <p>بزرگترین پلتفرم فروش آنلاین بانی‌مد با تمرکز بر تجربه کاربری، مسیر خرید مد و پوشاک را کوتاه و شفاف کرده است؛ جست‌وجوی هوشمند، فیلترهای حرفه‌ای (سایز، رنگ، جنس، کاربرد)، تصاویر دقیق و توضیحات کامل محصول کمک می‌کنند بدون سردرگمی به انتخاب برسید. ما کیفیت و اصالت کالا را جدی می‌گیریم و تلاش می‌کنیم موجودی به‌روز، قیمت عادلانه و فرآیند ارسال منظم را حفظ کنیم. علاوه بر این، با بخش محتوایی تخصصی در حوزه لایف استایل و سبک و زندگі، راهنمای سایز و نکات استایل، قبل از هر خرید دید واضح‌ترі نسبت به تناسب، کاربرد و ترکيبپذیري هر آيتم پيدا مي كنيدي.</p>
+        <h3>خرید لباس زنانه: از روزمره تا مجلسي</h3>
+        <p>در بخش زنانه مرکز خرید آنلاین بانی‌مد هر آنچه برای استایل روزمره، محل کار یا مهمانی لازم دارید فراهم است: مانتو و رویه، شومیز و بلوز، تیشرت و تاپ، شلوار جین زنانه، کتان، اسلش و جاگر، سارافون و دامن، سویشرت و هودی، پالتو و کاپشن زنانه. اگر به‌دنبال استایل نیمه‌رسمی یا مجلسی هستید، ست‌های کت‌وشلوار زنانه، لباس شب، کفش پاشنه‌دار و اکسسوری‌های هماهنگ (کیف، کمربند، زیورآلات مینیمال) به‌راحتی قابل ست‌کردن‌اند. برای تکمیل لایف استایل زنانه، شال و روسری در طرح‌ها و جنس‌های متنوع و همین‌طور کیف‌های ترند تا کلاسیک، دست شما را برای انتخاب باز می‌گذارند.</p>
+        </div>
+        <div class="namad">
+        <a href=""><img src="image/enamad.jpg" alt=""></a>
+        <a href=""><img src="image/etehadieh.jpg" alt=""></a>
+        <a href=""><img src="image/samandehi.jpg" alt=""></a>
+        <a href=""><img src="image/script.jpg" alt=""></a>
+        </div>
+    </div>
   </div>
   <div class="copyright">
     <p>©تمامی حقوق این وبسایت متعلق به امیرمحمدجلالی می‌باشد. پاییز 1404 </p>

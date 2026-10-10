@@ -1,12 +1,21 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fa" dir="rtl">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="product.css">
+    <link rel="stylesheet" href="projectbanimode.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <script src='https://kit.fontawesome.com/a076d05399.js' crossorigin='anonymous'></script>
-    <link rel="stylesheet" href="projectbanimode.css">
+    <link rel="icon" href="image/icon-title.jpeg" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100..900&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+
     <title>مشاهده محصول</title>
 </head>
 <body>
@@ -25,65 +34,108 @@
   </div>
 <div class="topnav">
         <div class="dropdown">
-            <button class="dropbtn"><i class="fa fa-bars"></i>دسته بندی کالا</button>   
+          <div class="mega-wrap">
+            <div class="dropbtn"><i class="fa fa-bars"></i>دسته بندی کالا</div>   
 
-            <div class="dropdown-content">
-                <a href=""><i class="fas fa-tshirt"></i>   مد و پوشاک</a>
-                <div class="more-dropdown">
-                  <div class="other">
-                    <div class="head"><a href="#">لباس مردانه</a></div>
-                    <a href="">کاپشن مردانه</a>
-                    <a href="">ژاکت و پلیور مردانه</a>
-                    <a href="">سویشرت مردانه</a>
-                    <a href="">هودی مردانه</a>
-                    <a href="">پافر مردانه</a>
-                    <a href="">پالتو مردانه</a>
-                    <a href="">بارانی مردانه</a>
-                    <a href="">شلوار مردانه</a>
-                    <a href="">پیراهن مردانه</a>
-                    <a href="">کت تک مردانه</a>
-                    <a href="">کت چرم مردانه</a>
-                    <a href="">کت و شلوار مردانه</a>
-                    <a href="">تیشرت مردانه</a>
-                  </div>
-                </div>
-                <a href=""><i class="fas fa-bicycle"></i>   ورزش و سفر</a>
-                <div class="more-dropdown">
-                    <div class="other">
-                  <div class="head"><a href="#">لباس ورزشی</a></div>
-                  <a href="">لباس ورزشی مردانه</a>
-                  <a href="">لباس ورزشی زنانه</a>
-                  <a href="">لباس ورزشی پسرانه</a>
-                  <div class="head"><a href="">کفش ورزشی</a></div>
-                  <a href="">کفش ورزشی مردانه</a>
-                  <a href="">کفش ورزشی زنانه</a>
-                  <a href="">کفش ورزشی پسرانه</a>
-                  </div>
-                </div>
-                <a href=""><i class="fas fa-heart"></i>   زیبایی و سلامت</a>
-                <a href=""><i class="fas fa-home"></i>   لوزام خانه</a>
-                <a href=""><i class="fab fa-black-tie"></i>   خانه مد</a>
-                <a href=""><i class="fas fa-stopwatch"></i>   ساعت و زیورالات</a>
-                <a href=""><i class="fas fa-child"></i>   کودک و سرگرمی</a>
-                <a href=""><i class="fas fa-laptop"></i>   کالای دیجیتال</a>
-                <a href="#"><i class="fas fa-paint-brush"></i>   هنر و سرگرمی</a>
-                <a href=""><i class="fas fa-star"></i>    جدیدترین ها</a>
-            </div>
-           
-    <a href="#">شگفت انگیز</a>
-    <a href="#">مد روز</a>
-    <a href="#">اوتلت</a>
-    <button class="dropbtn">برندها</button>
-        <div class="dropdown-content">
-          <div class="head"><a href="">برندها</a></div>
+      <div class="mega">
+      <input type="radio" name="cat" id="r-new">
+      <input type="radio" name="cat" id="r-poshak" checked>
+      <input type="radio" name="cat" id="r-sport">
+      <input type="radio" name="cat" id="r-health">
 
+        <!-- راست -->
+        <div class="mega-right">
+          <ul>
+            <label for="r-new"><i class='fas fa-star'></i>جدیدترین ها </label>
+            <label for="r-poshak"><i class='fas fa-tshirt'></i>مد و پوشاک </label>
+            <label for="r-sport"><i class='fas fa-biking'></i>ورزش و سفر </label>
+            <label for="r-health"><i class='fas fa-heart'></i>زیبایی و سلامت</label>
+            <label for="r-home"><i class="fa fa-home"></i>لوازم خانه </label>
+            <label for="r-style"><i class='fas fa-border-style'></i>خانه مد </label>
+            <label for="r-baby"><i class='fas fa-baby-carriage'></i>کودک و سرگرمی.</label>
+            <label for="r-watch"><i class='fas fa-stopwatch'></i>ساعت و زیورآت</label>
+            <label for="r-art"><i class='fab fa-artstation'></i>فرهنگ و هنری</label>
+            <label for="r-digital"><i class='fas fa-tv'></i>کالای دیجیتال</label>
+            <label for="r-animal"><i class='fas fa-shopping-basket'></i>پت شاپ </label>
+          </ul>
         </div>
-    <a href="#">خانه مد</a>
-    <a href="#">کارت هدیه</a>
-    <a href="#">بانی مگ</a>
+        <!-- وسط -->
+        <div class="mega-middle">
+              <div id="m-new" class="middle-panel">
+          <a class="all" href="#">همه محصولات جدیدترین‌ها ></a>
+          <ul>
+            <li><a href="#">جدیدترین مد و پوشاک</a></li>
+            <li><a href="#">جدیدترین ورزشی</a></li>
+            <li><a href="#">جدید‌ترین‌های سلامت و زیبایی</a></li>
+          </ul>
+        </div>
+                <div id="m-poshak" class="middle-panel">
+          <a class="all" href="#">همه محصولات مد و پوشاک ></a>
+          <ul>
+            <li><a href="#">لباس مردانه</a></li>
+            <li><a href="#">لباس زنانه</a></li>
+            <li><a href="#">محصولات بچگانه</a></li>
+            <li><a href="#">کفش مردانه</a></li>
+            <li><a href="#">کفش زنانه</a></li>
+            <li><a href="#">محصولات نوجوان</a></li>
+            <li><a href="#">کیف مردانه</a></li>
+            <li><a href="#">کیف زنانه</a></li>
+            <li><a href="#">محصولات نوزاد</a></li>
+            <li><a href="#">سایز بزرگ</a></li>
+            <li><a href="#">اکسسوری مردانه</a></li>
+            <li><a href="#">اکسسوری زنانه</a></li>
+          </ul>
+        </div>     
+        <div id="m-sport" class="middle-panel">
+          <a class="all" href="">همه محصولات ورزش و سفر</a>
+          <ul>
+            <li><a href="#">لباس ورزشی</a></li>
+            <li><a href="#">کفش ورزشی </a></li>
+            <li><a href="#">کیف ورزشی </a></li>
+            <li><a href="#">لوازم ورزش</a></li>
+          </ul>
+        </div>
+        <div id="m-health" class="middle-panel">
+          <a class="all" href="#">همه محصولات زیبایی و سلامت ‹</a>
+          <ul>
+            <li><a href="#">عطر و ادکلن</a></li>
+            <li><a href="#">لوازم آرایشی</a></li>
+          </ul>
+        </div>
       </div>
+                <!-- چپ -->
+        <div class="mega-left">
+    <a href="#" class="banner big">
+    <img src="image/megaleft1.jpg" alt="چرم مشهد">
+  </a>
+  <a href="#" class="banner big">
+    <img src="image/megaleft2.jpg" alt="pierre cardin">
+  </a>
+          <div class="brands">
+  <div class="label">برندهای<br>برگزیده</div>
+  <div class="box"><img src="image/brand1.jpg" alt="JootiJeans"></div>
+  <div class="box"><img src="image/brand2.jpg" alt="Jeanswest"></div>
+  <div class="box"><img src="image/brand3.jpg" alt="pierre cardin"></div>
+  <div class="box"><img src="image/brand4.jpg" alt="KOTON"></div>
+  <div class="box"><img src="image/brand5.jpg" alt="LC WAIKIKI"></div>
 </div>
-    <header class="header">
+        </div>
+      </div>
+    </div>
+
+    <div class="top-links">
+      <a href="#">شگفت انگیز</a>
+      <a href="#">اوتلت</a>
+      <div class="sep"></div>
+      <a href="#">برند ها</a>
+      <a href="#">خانه مد</a>
+      <a href="#">کارت هدیه</a>
+      <a href="#">بانی مگ</a>
+    </div>
+  </div>
+</div>      
+
+  <header class="header">
     <a href="projectbanimode.html" class="back">صفحه اصلی  >  </a>
     <h4>پیراهن دخترانه هیجا کد ۱۲۷</h4>
 </header>
